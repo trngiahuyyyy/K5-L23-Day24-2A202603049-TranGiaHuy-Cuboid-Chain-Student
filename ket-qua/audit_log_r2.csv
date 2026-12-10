@@ -1,0 +1,7 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s03f55,6822,Bus,TA,TC,2,E3,chinh,co,T,"Chieu cao Bus h=3.56m vuot chuan Bang 4.3 (<=3.50m) va khoang trong noc 0.44m, thu gon ve h=3.24m theo DX-04",khong
+2,L2,s03f58,6643,Cyclist,TB,TA,2,E3,chinh,co,T,"Khoang trong noc 0.33m trong ban kinh 22.2m (<=30m), siet gon h=1.50m sat dinh diem theo DX-04",khong
+2,L3,s03f17,6806,Cyclist,TC,TB,2,E3,chinh,co,T,"Khoang trong noc 0.35m tai 13.2m (<=30m), ha nhe va siet gon h=1.58m theo DX-04",khong
+2,L3,s04f30,6818,Bus,TC,TB,2,E3,chinh,co,T,"Khoang trong noc 0.51m (z98=1.18m, top=1.69m) tai 16.5m (<=30m), thu mat noc ve h=3.10m theo DX-04",khong
+2,L2,s01f58,6566,Car,TB,TC,3,E8,nhe,co,T,"Xe khuat phan than tren tai 24.6m (z98=-0.46m), bat occluded=1 theo [R-HUY-02]",khong
+2,L3,s03f53,6820,Bus,TC,TA,3,E3,chinh,co,T,"Khoang trong noc 0.39m va day -2.09m tai 17.7m (<=30m), chinh ve bot=-1.95m, h=3.03m theo DX-04",khong

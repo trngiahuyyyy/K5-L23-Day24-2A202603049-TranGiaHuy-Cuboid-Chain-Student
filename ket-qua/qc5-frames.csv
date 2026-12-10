@@ -1,0 +1,7 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s03f55,QF-01,da_quet_khong_e5,,,khong,khong,R-HUY-03,"Doi chieu 4 view LiDAR va 7 camera trong 50m (gom 2 Bus #6822 #6825 da bo sung), khong con vat thieu E5",TA,,Frame co mat do phuong tien cao
+L1,s05f57,QF-02,da_quet_khong_e5,,,khong,khong,R-HUY-03,"Frame thua (SPARSE_FRAMES), da quet toan bo 50m + camera, khong phat hien vat thieu E5",TA,,Frame thua uu tien quet theo quy dinh QC5
+L2,s01f58,QF-03,da_quet_khong_e5,,,khong,khong,R-HUY-03,"Quet du 50m va camera (20+ vat the, gom xe khuat #6566 da bat occluded=1), khong phat hien E5",TA,,Frame bay dong vat the
+L2,s02f36,QF-04,da_quet_khong_e5,,,khong,khong,R-HUY-03,"Quet du 50m gom via he phai (#6788 Pedestrian da gan), khong phat hien vat thieu E5",TA,,Frame co nguoi di bo tren via he
+L3,s03f17,QF-05,da_quet_khong_e5,,,khong,khong,R-HUY-03,"Quet du 50m (da xoa hop ma #6711 va siet #6706 #6709 #6806), khong phat hien E5",TA,,Frame co nhieu sua doi o V1/V2
+L3,s04f01,QF-06,da_quet_khong_e5,,,khong,khong,R-HUY-03,"Quet du 50m gom bai do le phai (#6743 #6816 mien co dia hinh DX-03), khong phat hien E5",TA,,Frame bay dia hinh le cao
